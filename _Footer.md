@@ -1,0 +1,1 @@
+Please make sure you install [tomato-bot](https://github.com/apps/tomato-bot) in your GitHub account
